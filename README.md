@@ -12,6 +12,15 @@ ToolHub 在 Windows 上集成项目资料、寄存器分析、CAN 与 DBC、串�
 
 所有下载均可免登录使用。每个安装文件都附带同名的 `.sha256`，可用 PowerShell 的 `Get-FileHash` 对照。GitHub 自动生成的 Source code 压缩包只有此页文档和图片，安装时请选择上表中的文件。
 
+<details>
+<summary>用手机扫码下载安卓 1.3.0</summary>
+
+<img src="images/android-download.png" width="228" alt="ToolHub 安卓 1.3.0 公开安装包下载二维码">
+
+请用手机相机或浏览器识别。这个二维码只用于下载安装包。绑定田地时，请用应用扫描自己电脑上生成的配对码。
+
+</details>
+
 ## 手机看菜
 
 ![电脑上的潮屿小镇，右上角可打开手机看菜](images/town.png)
