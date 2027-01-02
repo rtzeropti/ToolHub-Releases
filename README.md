@@ -1,25 +1,33 @@
-# ToolHub 工具台 1.3.0
+# ToolHub 工具台 1.3.1
 
-[下载安装包与校验文件](https://github.com/rtzeropti/ToolHub-Releases/releases/tag/1.3.0)　·　[查看所有版本](https://github.com/rtzeropti/ToolHub-Releases/releases)
+[下载安装包与校验文件](https://github.com/rtzeropti/ToolHub-Releases/releases/tag/1.3.1)　·　[查看所有版本](https://github.com/rtzeropti/ToolHub-Releases/releases)
 
 ToolHub 在 Windows 上集成项目资料、寄存器分析、CAN 与 DBC、串口日志、Git Bundle 等开发工具。安卓应用可与电脑传文件、开房间、一起游戏，也能在电脑关机后查看和收取已同步的庄稼。
 
 | 设备 | 适合的文件 | 打开方式 |
 | --- | --- | --- |
-| Windows x64 | [完整安装程序](https://github.com/rtzeropti/ToolHub-Releases/releases/download/1.3.0/ToolHub-1.3.0-Windows-x64-setup.exe) | 下载后运行安装向导 |
-| Windows x64 便携使用 | [完整 ZIP](https://github.com/rtzeropti/ToolHub-Releases/releases/download/1.3.0/ToolHub-1.3.0-Windows-x64.zip) | 解压到新文件夹，双击「启动工具台.exe」 |
-| Android 10 及以上 | [已签名的 APK](https://github.com/rtzeropti/ToolHub-Releases/releases/download/1.3.0/ToolHub-Android-1.3.0.apk) | 在手机打开 APK，按系统提示安装 |
+| Windows x64 | [完整安装程序](https://github.com/rtzeropti/ToolHub-Releases/releases/download/1.3.1/ToolHub-1.3.1-Windows-x64-setup.exe) | 下载后运行安装向导 |
+| Windows x64 便携使用 | [完整 ZIP](https://github.com/rtzeropti/ToolHub-Releases/releases/download/1.3.1/ToolHub-1.3.1-Windows-x64.zip) | 解压到新文件夹，双击「启动工具台.exe」 |
+| Android 10 及以上 | [已签名的 APK](https://github.com/rtzeropti/ToolHub-Releases/releases/download/1.3.1/ToolHub-Android-1.3.1.apk) | 在手机打开 APK，按系统提示安装 |
 
 所有下载均可免登录使用。每个安装文件都附带同名的 `.sha256`，可用 PowerShell 的 `Get-FileHash` 对照。GitHub 自动生成的 Source code 压缩包只有此页文档和图片，安装时请选择上表中的文件。
 
 <details>
-<summary>用手机扫码下载安卓 1.3.0</summary>
+<summary>用手机扫码下载安卓 1.3.1</summary>
 
-<img src="images/android-download.png" width="228" alt="ToolHub 安卓 1.3.0 公开安装包下载二维码">
+<img src="images/android-download.png" width="228" alt="ToolHub 安卓 1.3.1 公开安装包下载二维码">
 
 请用手机相机或浏览器识别。这个二维码只用于下载安装包。绑定田地时，请用应用扫描自己电脑上生成的配对码。
 
 </details>
+
+## 1.3.1 更新
+
+- 修正 CAN 负载中空通道拉低平均值的问题。结构体支持带符号的整型声明，C 代码检查能分辨字符串中的网址和注释。
+- 大厅为短暂掉线的来宾保留座位，重连后重新准备即可开局。《烽河志》加入三档特效，单机和大厅都能在演武场试招。
+- 修复小镇时间回拨和电脑与中转的成熟时间偏差。手机配对中断后可检查上次绑定。安卓改进扫码旋转和后台重连，支持接收 `.gitignore` 等文件。
+
+已安装安卓 1.3.0 正式版的用户可直接覆盖安装，保留小镇、绑定和回放。Windows 1.3.0 用户如已配置授权更新源，可在「设置 → 更新与组件」检查更新。
 
 ## 手机看菜
 
@@ -32,7 +40,7 @@ ToolHub 在 Windows 上集成项目资料、寄存器分析、CAN 与 DBC、串�
 
 <p align="center"><img src="images/farm.png" width="30%" alt="手机绑定电脑小镇"> <img src="images/before.png" width="30%" alt="两块成熟，共六份可收"> <img src="images/after.png" width="30%" alt="两块金穗麦已收，六份待入仓"></p>
 
-**收了菜，电脑上还没有显示？** 请确认电脑打开的是原来的小岛，并已联网。小镇在前台时约每 20 秒同步一次。仓库已满时先腾出位置再同步。电脑离线期间，手机仅能收取上次已同步的作物。关机前可手动同步刚播种的田块。
+**收了菜，电脑上还没有显示？** 请确认电脑打开的是原来的小岛，并已联网。小镇保持打开时约每 20 秒尝试同步一次，切换标签或最小化后也会尝试同步。退出小镇后，收成会等到重新打开原岛再入仓。仓库已满时先腾出位置再同步。电脑离线期间，手机仅能收取上次已同步的作物。关机前可手动同步刚播种的田块。
 
 手机首页「我的小镇」有独立存档。「手机看菜」操作绑定的电脑田地。开启田地服务后，所选服务器会保存岛屿标识、岛名、田地、作物和收菜回执。货币、仓库、建筑和居民故事都在原设备上。更换手机可在电脑撤销所有手机授权。若要删除服务器上的田地，请先同步待入仓收成，再关闭手机看菜。
 
